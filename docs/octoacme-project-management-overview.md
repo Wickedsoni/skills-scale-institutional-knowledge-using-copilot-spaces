@@ -18,7 +18,13 @@ Applies to all cross-functional projects that deliver product features, services
 - Product Manager (PdM): defines outcomes, prioritizes backlog, and measures success.
 - Developers: implement features, collaborate on design and testability.
 - QA/Testing: validate quality and acceptance criteria.
+- UX/UI Designer: designs user flows, wireframes, and prototypes; advocates for end-user experience.
+- Technical Writer: authors and maintains user guides, release notes, and API documentation.
+- DevOps Engineer: builds and operates CI/CD pipelines, infrastructure, and deployment automation.
+- Customer Support Specialist: interfaces with end users, captures feedback, and relays issues to the product team.
 - Stakeholders: provide inputs and approvals.
+
+For full role descriptions and interaction guidance, see [OctoAcme Roles & Personas](./octoacme-roles-and-personas.md).
 
 ## Key Artifacts
 - Project Charter / One-pager
@@ -27,6 +33,7 @@ Applies to all cross-functional projects that deliver product features, services
 - Acceptance Criteria & Definition of Done
 - Risk Register
 - Retrospective notes and action items
+- [RACI & Ownership Matrix](./octoacme-raci-and-ownership-matrix.md): maps roles to lifecycle phases and artifacts to establish clear accountability at project kickoff.
 
 ## Lifecycle (high-level)
 1. Initiation: problem statement, stakeholders, high-level timeline.
